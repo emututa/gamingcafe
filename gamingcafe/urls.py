@@ -38,21 +38,6 @@ router.register(r'customers', CustomerViewSet, basename='customers')
 router.register(r'consoles', ConsoleViewSet, basename='consoles')
 router.register(r'sessions', GameSessionViewSet, basename='sessions')
 
-# urlpatterns = [
-#     path('admin/', admin.site.urls),
-#     path('api/', include(router.urls)),
-
-#     # user registration & approval endpoints
-#     path('api/auth/register/', RegisterView.as_view(), name='register'),
-#     path('api/auth/pending/', PendingUsersView.as_view(), name='pending-users'),
-#     path('api/auth/approve/<int:pk>/', ApproveUserView.as_view(), name='approve-user'),
-
-#     # JWT endpoints (token obtain will be normal endpoint that issues token;
-#     # authentication will block unapproved users because ApprovedJWTAuthentication checks is_approved)
-#     path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
-#     path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
-# ]
-
 
 # Simple homepage view
 def homepage(request):
